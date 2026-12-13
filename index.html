@@ -211,7 +211,7 @@
   .legend span { display: inline-flex; align-items: center; gap: 6px; }
   .legend i { width: 16px; height: 3px; border-radius: 2px; display: inline-block; }
 
-  /* ===== 住宿与门票卡片 (含动态日历) ===== */
+  /* ===== 住宿与门票卡片 ===== */
   .info-item {
     display: flex; gap: 14px; background: var(--card); 
     border: 1px solid var(--line); border-radius: 14px; 
@@ -306,6 +306,7 @@
   .tl-body { border-left: 2px solid var(--line); padding: 0 0 10px 14px; margin-left: -2px; }
   .tl-body .place { font-size: 14px; font-weight: 600; }
 
+  /* 景点折叠介绍组件 */
   .tl-body details { margin-top: 6px; }
   .tl-body summary {
     font-size: 12px; color: var(--accent); cursor: pointer;
@@ -913,7 +914,7 @@
 <!-- ================= 逐日行程 (可折叠) ================= -->
 <section id="itinerary">
   <h2>逐日行程</h2>
-  <p class="hint">点击日期栏可收起或展开当天的安排</p>
+  <p class="hint">点击日期栏可收起或展开当天的安排，点击“景点介绍”看科普</p>
 
   <!-- D1 -->
   <details class="day" open>
@@ -937,6 +938,10 @@
         <div class="tl-body">
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Kove+Hotel+by+The+Pyramids" target="_blank" rel="noopener">Kove Hotel</a>
           <p>办理入住，稍作休整</p>
+          <details>
+            <summary>酒店介绍</summary>
+            <div class="desc">位于吉萨区，距离金字塔非常近。酒店提供舒适的住宿环境，部分房间可直接看到金字塔景观。</div>
+          </details>
         </div>
       </div>
       <div class="tl-row">
@@ -945,6 +950,10 @@
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Mall+of+Egypt" target="_blank" rel="noopener">Mall of Egypt (埃及购物中心)</a>
           <p>开罗最大的购物中心之一，吃晚餐、逛街放松</p>
           <span class="tag opt">休闲倒时差</span>
+          <details>
+            <summary>商场介绍</summary>
+            <div class="desc">开罗吉萨区最大的商场，拥有众多国际品牌、大型超市和丰富的餐饮选择，适合抵达第一天轻松游览并解决晚餐。</div>
+          </details>
         </div>
       </div>
     </div>
@@ -965,6 +974,10 @@
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=29.9792,31.1342" target="_blank" rel="noopener">吉萨金字塔群</a>
           <p>睡到自然醒，吃完早餐前往。含胡夫金字塔内部参观。</p>
           <span class="tag confirm">已购票</span>
+          <details>
+            <summary>景点介绍</summary>
+            <div class="desc">埃及文明的象征，现存最大的古代建筑奇迹。包含胡夫、卡夫拉、孟卡拉三座金字塔及狮身人面像。</div>
+          </details>
         </div>
       </div>
       <div class="tl-row">
@@ -973,6 +986,10 @@
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Grand+Egyptian+Museum" target="_blank" rel="noopener">午餐：GEM ZOOBA 餐厅</a>
           <p>就在拉美西斯雕像后面，大阶梯对面。接受拼桌可早点进</p>
           <span class="tag confirm">推荐</span>
+          <details>
+            <summary>ZOOBA 介绍</summary>
+            <div class="desc">大埃及博物馆内的网红餐厅。提供地道的埃及菜与国际快餐。推荐洛神花果汁和柠檬薄荷果汁，天气热的时候超级解暑！</div>
+          </details>
         </div>
       </div>
       <div class="tl-row">
@@ -981,6 +998,10 @@
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Grand+Egyptian+Museum" target="_blank" rel="noopener">GEM 探索游戏</a>
           <p>Glass Hall 集合，约 1 小时</p>
           <span class="tag confirm">已购票</span>
+          <details>
+            <summary>游戏介绍</summary>
+            <div class="desc">以互动解谜的方式探索大埃及博物馆的各个角落，需要自带智能手机，全程英文或阿拉伯语。</div>
+          </details>
         </div>
       </div>
       <div class="tl-row">
@@ -989,6 +1010,10 @@
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Grand+Egyptian+Museum" target="_blank" rel="noopener">大埃及博物馆 (GEM)</a>
           <p>正式入馆，看图坦卡蒙展厅与主馆</p>
           <span class="tag confirm">已购票</span>
+          <details>
+            <summary>景点介绍</summary>
+            <div class="desc">全球最大的考古博物馆，收藏超10万件文物，包括图坦卡蒙法老的完整随葬品（黄金面具等）。建筑本身就是一件现代杰作。</div>
+          </details>
         </div>
       </div>
     </div>
@@ -1016,6 +1041,10 @@
         <div class="tl-body">
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Pyramisa+Island+Hotel+Aswan" target="_blank" rel="noopener">Pyramisa Island Hotel</a>
           <p>办理入住，短暂休息</p>
+          <details>
+            <summary>酒店介绍</summary>
+            <div class="desc">位于尼罗河中央的岛屿上，环境幽静，需要乘船或通过堤道进入。拥有极佳的河景和泳池。</div>
+          </details>
         </div>
       </div>
       <div class="tl-row">
@@ -1024,6 +1053,22 @@
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Philae+Temple" target="_blank" rel="noopener">菲莱神庙</a>
           <p>乘小船前往，傍晚光线极佳</p>
           <span class="tag book">🎫 需订票</span>
+          <details>
+            <summary>景点介绍</summary>
+            <div class="desc">献给女神伊西斯的神庙，因阿斯旺大坝建设被整体迁移到阿吉勒基亚岛。需要乘坐小船前往，傍晚时的神庙灯光极具神秘色彩。</div>
+          </details>
+        </div>
+      </div>
+      <div class="tl-row">
+        <div class="tl-time">18:00<small>EET</small></div>
+        <div class="tl-body">
+          <span class="place">尼罗河三桅帆船 (Felucca)</span>
+          <p>在河上看日落，早点吃晚餐休息</p>
+          <span class="tag opt">可选</span>
+          <details>
+            <summary>活动介绍</summary>
+            <div class="desc">乘坐传统的无动力帆船在尼罗河上漫游，是阿斯旺最经典的体验之一。日落时分，河面呈金色，非常宁静。</div>
+          </details>
         </div>
       </div>
     </div>
@@ -1044,6 +1089,10 @@
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Abu+Simbel+Temples" target="_blank" rel="noopener">阿布辛贝神庙</a>
           <p>拼车/包车出发（单程3.5h），中午返回阿斯旺</p>
           <span class="tag book">🚗 需拼车/包车</span>
+          <details>
+            <summary>景点介绍</summary>
+            <div class="desc">拉美西斯二世建造的宏伟岩窟神庙，最著名的是每年2月和10月两次的“太阳节”奇观，阳光会直射入神庙最深处照亮神像。</div>
+          </details>
         </div>
       </div>
       <div class="tl-row">
@@ -1052,6 +1101,10 @@
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Sofitel+Legend+Old+Cataract+Aswan" target="_blank" rel="noopener">老瀑布酒店 (Old Cataract)</a>
           <p>享用下午茶，欣赏尼罗河最美的一段风景</p>
           <span class="tag book">🍰 建议提前预约</span>
+          <details>
+            <summary>酒店介绍</summary>
+            <div class="desc">极具历史传奇色彩的酒店。阿加莎·克里斯蒂在此写下了《尼罗河上的惨案》。其露台下午茶是俯瞰尼罗河最绝佳的位置，需着装得体。</div>
+          </details>
         </div>
       </div>
     </div>
@@ -1072,6 +1125,10 @@
           <span class="place">阿斯旺退房，包车前往卢克索</span>
           <p>车程约 4 小时，可顺路游览科翁坡神庙、埃德富神庙</p>
           <span class="tag book">🚗 包车进行中</span>
+          <details>
+            <summary>沿途景点介绍</summary>
+            <div class="desc">包车途中可停靠科翁坡神庙（罕见的双神庙，供奉鳄鱼神与鹰神）和埃德富神庙（埃及保存最完好的神庙之一）。</div>
+          </details>
         </div>
       </div>
       <div class="tl-row">
@@ -1079,6 +1136,10 @@
         <div class="tl-body">
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Aracan+Eatabe+Luxor+Hotel" target="_blank" rel="noopener">Aracan Eatabe Luxor Hotel</a>
           <p>抵达卢克索东岸办理入住，傍晚可看卢克索神庙夜景</p>
+          <details>
+            <summary>酒店介绍</summary>
+            <div class="desc">位于卢克索东岸，距离卢克索神庙和尼罗河很近，地理位置优越，拥有不错的河景。</div>
+          </details>
         </div>
       </div>
     </div>
@@ -1099,6 +1160,10 @@
           <span class="place">热气球体验</span>
           <p>清晨起飞俯瞰帝王谷与尼罗河</p>
           <span class="tag book">🎈 需提前预订</span>
+          <details>
+            <summary>活动介绍</summary>
+            <div class="desc">卢克索是全球性价比最高的热气球体验地之一。清晨从西岸起飞，可以俯瞰帝王谷、女王神庙以及尼罗河两岸的壮丽晨景。</div>
+          </details>
         </div>
       </div>
       <div class="tl-row">
@@ -1107,6 +1172,10 @@
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Valley+of+the+Kings" target="_blank" rel="noopener">卢克索西岸</a>
           <p>帝王谷、哈特谢普苏特女王神庙、门农巨像</p>
           <span class="tag book">🎫 需提前订票</span>
+          <details>
+            <summary>景点介绍</summary>
+            <div class="desc">帝王谷是新王国时期法老们的陵墓群，深藏于荒山峡谷中；女王神庙依悬崖而建，气势磅礴；门农巨像是两尊巨大的石像。</div>
+          </details>
         </div>
       </div>
       <div class="tl-row">
@@ -1115,6 +1184,10 @@
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Karnak+Temple" target="_blank" rel="noopener">卡纳克神庙</a>
           <p>下午参观庞大的柱厅，光线极佳</p>
           <span class="tag book">🎫 需提前订票</span>
+          <details>
+            <summary>景点介绍</summary>
+            <div class="desc">世界上最大的神庙群之一。其大柱厅拥有134根巨大的石柱，是古埃及建筑史上的奇迹。下午斜阳照进石柱时非常出片。</div>
+          </details>
         </div>
       </div>
     </div>
@@ -1142,6 +1215,10 @@
         <div class="tl-body">
           <a class="place" href="https://www.google.com/maps/search/?api=1&query=Al+Kasr+Sahl+Hasheesh" target="_blank" rel="noopener">Al Kasr Sahl Hasheesh</a>
           <p>入住全包度假村，开始享受红海圣诞假期</p>
+          <details>
+            <summary>酒店介绍</summary>
+            <div class="desc">位于红海 Sahl Hasheesh 区域的高端全包度假村。拥有私人沙滩、多个泳池、丰富的餐饮和娱乐设施，非常适合放松身心。</div>
+          </details>
         </div>
       </div>
     </div>
@@ -1161,6 +1238,10 @@
         <div class="tl-body">
           <span class="place">度假村内自由活动</span>
           <p>上午可出海浮潜或在沙滩休息，11:30 退房</p>
+          <details>
+            <summary>活动建议</summary>
+            <div class="desc">红海是世界级的潜水胜地。如果有时间，可以早起参加酒店的出海浮潜团，或者就在沙滩上享受最后的阳光。</div>
+          </details>
         </div>
       </div>
       <div class="tl-row">
@@ -1466,4 +1547,5 @@
 })();
 </script>
 </body>
+</html>
 </html>
